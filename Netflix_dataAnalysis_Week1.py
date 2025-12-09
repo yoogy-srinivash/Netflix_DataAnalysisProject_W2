@@ -15,7 +15,6 @@ df['date_added'] = df['date_added'].fillna("Unknown")
 df['year'] = df['year'].fillna("Unknown")
 df['rating'] = df['rating'].fillna("Unknown")
 df['duration'] = df['duration'].fillna("Unknown")
-df['listed_in'] = df['listed_in'].fillna("Unknown")
 
 #dropping rows with missing title
 df = df.dropna(subset=['title'])
