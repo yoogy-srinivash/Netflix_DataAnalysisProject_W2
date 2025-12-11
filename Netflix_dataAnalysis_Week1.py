@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 #loading dataset
-df = pd.read_csv("D:\\Cosmic\\GOOGLE_COLLAB_WORK\\netflix_titles.csv")
+df = pd.read_csv("D:\\Cosmic\\MENTORSHIP_WORK\\PythonWeekly_Projects\\Week2_Project\\Data\\netflix_title.csv")
 df.head()
 df.info()
 
@@ -15,6 +15,7 @@ df['date_added'] = df['date_added'].fillna("Unknown")
 df['year'] = df['year'].fillna("Unknown")
 df['rating'] = df['rating'].fillna("Unknown")
 df['duration'] = df['duration'].fillna("Unknown")
+df['listed_in'] = df['listed_in'].fillna("Unknown")
 
 #dropping rows with missing title
 df = df.dropna(subset=['title'])
